@@ -1,5 +1,5 @@
 
-name: Update GitHub Profile README
+name: Update GitHub Profile
 
 on:
   schedule:
@@ -12,44 +12,57 @@ on:
       - main
       - master
     paths:
+      - "README.md"
       - "scripts/update_repos.py"
+      - "scripts/generate_dashboard.py"
       - ".github/workflows/update-profile.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-profile-readme
+  group: update-profile
   cancel-in-progress: false
 
 jobs:
-  update-readme:
+  update-profile:
+    name: Update Profile Dashboard
     runs-on: ubuntu-latest
 
     steps:
+      # Step 1: Checkout repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Step 2: Configure Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
 
-      - name: Update public repository list
+      # Step 3: Update public repository list
+      - name: Update public repositories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_repos.py
 
-      - name: Commit and push changes
+      # Step 4: Generate GitHub dashboard SVGs
+      - name: Generate dashboard cards
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/generate_dashboard.py
+
+      # Step 5: Commit generated changes
+      - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md
+          git add README.md assets/*.svg
 
           if git diff --cached --quiet; then
-            echo "No README changes to commit."
+            echo "No changes to commit."
           else
-            git commit -m "chore: update public repositories"
+            git commit -m "chore: update profile dashboard"
             git push
           fi
