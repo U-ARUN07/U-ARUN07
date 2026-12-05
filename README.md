@@ -1,261 +1,103 @@
-
-<div align="center">
-
-# Hi, I'm Arun 👋
+# 👋 Hi, I'm Arun
 
 ### Java Full Stack Developer | Software Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;Building+Real+World+Applications;Always+Learning+and+Building" />
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00D9A6&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+Cloud+%26+DevOps;Building+Scalable+Applications;Code+%7C+Learn+%7C+Build+%7C+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=23\&pause=1000\&color=00D9A6\&center=true\&vCenter=true\&width=600\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL;Exploring+Cloud+%26+DevOps;Building+Scalable+Applications;Code+%7C+Learn+%7C+Build+%7C+Repeat)" />
+\</p>
 
-<img src="https://komarev.com/ghpvc/?username=U-ARUN07&style=for-the-badge&color=00c9a7" />
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=U-ARUN07&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=U-ARUN07\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science and Engineering Student
-- 💻 Java Full Stack Developer
-- 🌱 Learning Spring Boot, System Design and Cloud Technologies
-- ☁️ Exploring AWS, Docker and DevOps
-- 🚀 Interested in building scalable applications
-- 🤝 Open to collaboration and opportunities
+- 🎓 Computer Science and Engineering Student (2023–2027)
+- 💻 Aspiring Java Full Stack Developer
+- 🌱 Currently learning Java, Spring Boot, React.js and System Design
+- ☁️ Exploring AWS, Docker, Jenkins and DevOps
+- 🚀 Interested in building scalable and real-world applications
+- 🤝 Open to collaboration and learning opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<div align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,react,nextjs,nodejs,spring,html,css,tailwind,mysql,mongodb,postgres,aws,docker,git,github,jenkins&perline=7" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,js,ts](https://skillicons.dev/icons?i=java,python,c,cpp,js,ts)" />
+\</p>
 
-</div>
+### Frontend Development
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" />
+\</p>
 
-## 🚀 My Projects & Repositories
+### Backend Development
 
-All my public GitHub repositories are automatically listed below.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express](https://skillicons.dev/icons?i=spring,nodejs,express)" />
+\</p>
 
-<!-- REPO-LIST:START -->
+### Database
 
-### 📚 Total Public Repositories: 21
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb](https://skillicons.dev/icons?i=mysql,postgres,mongodb)" />
+\</p>
 
-*Last updated: 05 December 2026, 16:58 UTC*
+### Cloud & DevOps
 
-### 📁 [U-ARUN07](https://github.com/U-ARUN07/U-ARUN07)
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,maven](https://skillicons.dev/icons?i=aws,docker,jenkins,git,github,maven)" /> \</p>
 
-My Developer Portfolio
+### Tools & Technologies
 
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [jwt-authentication-springboot](https://github.com/U-ARUN07/jwt-authentication-springboot)
-
-JWT Authentication system using Spring Boot, Spring Security, PostgreSQL and Swagger.
-
-**Language:** Java | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [healthremindapp](https://github.com/U-ARUN07/healthremindapp)
-
-No description provided.
-
-**Language:** Not specified | ⭐ 0 | 🍴 0
+\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,idea,postman,linux](https://skillicons.dev/icons?i=vscode,idea,postman,linux)" /> \</p>
 
 ---
 
-### 📁 [demo1](https://github.com/U-ARUN07/demo1)
-
-No description provided.
-
-**Language:** Not specified | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [ai-career-companion](https://github.com/U-ARUN07/ai-career-companion)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [rag-internship-matching](https://github.com/U-ARUN07/rag-internship-matching)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [rag-product-assistant](https://github.com/U-ARUN07/rag-product-assistant)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [cover-letter-generation](https://github.com/U-ARUN07/cover-letter-generation)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [resume-parsing-api](https://github.com/U-ARUN07/resume-parsing-api)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [user-management-api](https://github.com/U-ARUN07/user-management-api)
-
-No description provided.
-
-**Language:** Python | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [Placement-Intelligence-System](https://github.com/U-ARUN07/Placement-Intelligence-System)
-
-No description provided.
-
-**Language:** Java | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [portfolio](https://github.com/U-ARUN07/portfolio)
-
-No description provided.
-
-**Language:** TypeScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [doctor-consultation-app](https://github.com/U-ARUN07/doctor-consultation-app)
-
-No description provided.
-
-**Language:** TypeScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [civix-portal](https://github.com/U-ARUN07/civix-portal)
-
-No description provided.
-
-**Language:** JavaScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [FinSight](https://github.com/U-ARUN07/FinSight)
-
-FinSight — A Smart Task & Finance Tracker built using HTML, CSS, and JavaScript with GitHub Actions integration for real-time data storage. Includes task management, expense tracking, analytics, and theme customization.
-
-**Language:** JavaScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [FinSight-API](https://github.com/U-ARUN07/FinSight-API)
-
-No description provided.
-
-**Language:** JavaScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [WeatherNow](https://github.com/U-ARUN07/WeatherNow)
-
-WeatherNow — A modern, real-time weather forecasting web app with live time sync, 5-day forecast, and auto-changing weather backgrounds.
-
-**Language:** JavaScript | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [todo-list](https://github.com/U-ARUN07/todo-list)
-
-A simple and responsive To-Do List web app built using HTML, CSS, and JavaScript by U ARUN.
-
-**Language:** CSS | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [feedback-system](https://github.com/U-ARUN07/feedback-system)
-
-No description provided.
-
-**Language:** HTML | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [Form-Validation](https://github.com/U-ARUN07/Form-Validation)
-
-No description provided.
-
-**Language:** HTML | ⭐ 0 | 🍴 0
-
----
-
-### 📁 [Calculator](https://github.com/U-ARUN07/Calculator)
-
-No description provided.
-
-**Language:** JavaScript | ⭐ 0 | 🍴 0
-
----
-
-<!-- REPO-LIST:END -->
+## 🚀 Featured Projects
+
+| Project                                                                                | Description                                    | Technologies                                   |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------- |
+| [JWT Authentication System](https://github.com/U-ARUN07/jwt-authentication-springboot) | Secure authentication and authorization system | Java, Spring Boot, Spring Security, PostgreSQL |
+| [AI Career Companion](https://github.com/U-ARUN07/ai-career-companion)                 | AI-powered career assistance project           | Python, AI                                     |
+| [Resume Parsing API](https://github.com/U-ARUN07/resume-parsing-api)                   | Extracting structured information from resumes | Python, NLP                                    |
+| [FinSight](https://github.com/U-ARUN07/FinSight)                                       | Smart task and finance tracker                 | HTML, CSS, JavaScript                          |
+| [WeatherNow](https://github.com/U-ARUN07/WeatherNow)                                   | Real-time weather forecasting application      | JavaScript                                     |
+| [Developer Portfolio](https://github.com/U-ARUN07/portfolio)                           | Personal developer portfolio                   | TypeScript                                     |
+
+\<p align="center">   \<a href="[https://github.com/U-ARUN07?tab=repositories](https://github.com/U-ARUN07?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore-All%20Repositories-00D9A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-All%20Repositories-00D9A6?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=U-ARUN07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=U-ARUN07\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=U-ARUN07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=U-ARUN07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=U-ARUN07&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=U-ARUN07&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=U-ARUN07&theme=tokyonight&hide_border=true" />
-
-</div>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=U-ARUN07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=U-ARUN07\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=U-ARUN07&theme=tokyo-night&hide_border=true" />
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=U-ARUN07&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=U-ARUN07\&theme=tokyo-night\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<div align="center">
+\<p align="center">   \<a href="[https://github.com/U-ARUN07](https://github.com/U-ARUN07)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
-<a href="https://github.com/U-ARUN07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</a>
+---
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+\<h3 align="center">💡 Code | Learn | Build | Repeat\</h3>
 
-</div>
-
-<div align="center">
-
-### 💡 Code | Learn | Build | Repeat
-
-</div>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Let's connect and build something amazing.
+\</p>
