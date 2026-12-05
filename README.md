@@ -40,7 +40,177 @@ All my public GitHub repositories are automatically listed below.
 
 <!-- REPO-LIST:START -->
 
-⏳ Repository list will be generated automatically.
+### 📚 Total Public Repositories: 21
+
+*Last updated: 05 December 2026, 16:58 UTC*
+
+### 📁 [U-ARUN07](https://github.com/U-ARUN07/U-ARUN07)
+
+My Developer Portfolio
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [jwt-authentication-springboot](https://github.com/U-ARUN07/jwt-authentication-springboot)
+
+JWT Authentication system using Spring Boot, Spring Security, PostgreSQL and Swagger.
+
+**Language:** Java | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [healthremindapp](https://github.com/U-ARUN07/healthremindapp)
+
+No description provided.
+
+**Language:** Not specified | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [demo1](https://github.com/U-ARUN07/demo1)
+
+No description provided.
+
+**Language:** Not specified | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [ai-career-companion](https://github.com/U-ARUN07/ai-career-companion)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [rag-internship-matching](https://github.com/U-ARUN07/rag-internship-matching)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [rag-product-assistant](https://github.com/U-ARUN07/rag-product-assistant)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [cover-letter-generation](https://github.com/U-ARUN07/cover-letter-generation)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [resume-parsing-api](https://github.com/U-ARUN07/resume-parsing-api)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [user-management-api](https://github.com/U-ARUN07/user-management-api)
+
+No description provided.
+
+**Language:** Python | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [Placement-Intelligence-System](https://github.com/U-ARUN07/Placement-Intelligence-System)
+
+No description provided.
+
+**Language:** Java | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [portfolio](https://github.com/U-ARUN07/portfolio)
+
+No description provided.
+
+**Language:** TypeScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [doctor-consultation-app](https://github.com/U-ARUN07/doctor-consultation-app)
+
+No description provided.
+
+**Language:** TypeScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [civix-portal](https://github.com/U-ARUN07/civix-portal)
+
+No description provided.
+
+**Language:** JavaScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [FinSight](https://github.com/U-ARUN07/FinSight)
+
+FinSight — A Smart Task & Finance Tracker built using HTML, CSS, and JavaScript with GitHub Actions integration for real-time data storage. Includes task management, expense tracking, analytics, and theme customization.
+
+**Language:** JavaScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [FinSight-API](https://github.com/U-ARUN07/FinSight-API)
+
+No description provided.
+
+**Language:** JavaScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [WeatherNow](https://github.com/U-ARUN07/WeatherNow)
+
+WeatherNow — A modern, real-time weather forecasting web app with live time sync, 5-day forecast, and auto-changing weather backgrounds.
+
+**Language:** JavaScript | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [todo-list](https://github.com/U-ARUN07/todo-list)
+
+A simple and responsive To-Do List web app built using HTML, CSS, and JavaScript by U ARUN.
+
+**Language:** CSS | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [feedback-system](https://github.com/U-ARUN07/feedback-system)
+
+No description provided.
+
+**Language:** HTML | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [Form-Validation](https://github.com/U-ARUN07/Form-Validation)
+
+No description provided.
+
+**Language:** HTML | ⭐ 0 | 🍴 0
+
+---
+
+### 📁 [Calculator](https://github.com/U-ARUN07/Calculator)
+
+No description provided.
+
+**Language:** JavaScript | ⭐ 0 | 🍴 0
+
+---
 
 <!-- REPO-LIST:END -->
 
