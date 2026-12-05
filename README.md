@@ -141,8 +141,27 @@ I enjoy turning ideas into working applications. My interests include backend en
   <summary><b>▸ Open repository explorer</b> — browse my public repositories</summary>
 
   <!-- REPO-LIST:START -->
-  _Repository list will be generated automatically by GitHub Actions._
-  <!-- REPO-LIST:END -->
+- **[jwt-authentication-springboot](https://github.com/U-ARUN07/jwt-authentication-springboot)** — JWT Authentication system using Spring Boot, Spring Security, PostgreSQL and Swagger. `⭐ 0` ` Java `
+- **[healthremindapp](https://github.com/U-ARUN07/healthremindapp)** — No description provided. `⭐ 0` ` Not specified `
+- **[demo1](https://github.com/U-ARUN07/demo1)** — No description provided. `⭐ 0` ` Not specified `
+- **[ai-career-companion](https://github.com/U-ARUN07/ai-career-companion)** — No description provided. `⭐ 0` ` Python `
+- **[rag-product-assistant](https://github.com/U-ARUN07/rag-product-assistant)** — No description provided. `⭐ 0` ` Python `
+- **[cover-letter-generation](https://github.com/U-ARUN07/cover-letter-generation)** — No description provided. `⭐ 0` ` Python `
+- **[rag-internship-matching](https://github.com/U-ARUN07/rag-internship-matching)** — No description provided. `⭐ 0` ` Python `
+- **[resume-parsing-api](https://github.com/U-ARUN07/resume-parsing-api)** — No description provided. `⭐ 0` ` Python `
+- **[user-management-api](https://github.com/U-ARUN07/user-management-api)** — No description provided. `⭐ 0` ` Python `
+- **[Placement-Intelligence-System](https://github.com/U-ARUN07/Placement-Intelligence-System)** — No description provided. `⭐ 0` ` Java `
+- **[portfolio](https://github.com/U-ARUN07/portfolio)** — No description provided. `⭐ 0` ` TypeScript `
+- **[doctor-consultation-app](https://github.com/U-ARUN07/doctor-consultation-app)** — No description provided. `⭐ 0` ` TypeScript `
+- **[civix-portal](https://github.com/U-ARUN07/civix-portal)** — No description provided. `⭐ 0` ` JavaScript `
+- **[FinSight](https://github.com/U-ARUN07/FinSight)** — FinSight — A Smart Task & Finance Tracker built using HTML, CSS, and JavaScript with GitHub Actions integration for real-time data storage. Includes task management, expense tracking, analytics, and theme customization. `⭐ 0` ` JavaScript `
+- **[FinSight-API](https://github.com/U-ARUN07/FinSight-API)** — No description provided. `⭐ 0` ` JavaScript `
+- **[WeatherNow](https://github.com/U-ARUN07/WeatherNow)** — WeatherNow — A modern, real-time weather forecasting web app with live time sync, 5-day forecast, and auto-changing weather backgrounds. `⭐ 0` ` JavaScript `
+- **[todo-list](https://github.com/U-ARUN07/todo-list)** — A simple and responsive To-Do List web app built using HTML, CSS, and JavaScript by U ARUN. `⭐ 0` ` CSS `
+- **[feedback-system](https://github.com/U-ARUN07/feedback-system)** — No description provided. `⭐ 0` ` HTML `
+- **[Form-Validation](https://github.com/U-ARUN07/Form-Validation)** — No description provided. `⭐ 0` ` HTML `
+- **[Calculator](https://github.com/U-ARUN07/Calculator)** — No description provided. `⭐ 0` ` JavaScript `
+<!-- REPO-LIST:END -->
 
 </details>
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="700" height="220" viewBox="0 0 700 220">
+    <title>MOST USED LANGUAGES</title>
+    <rect width="100%" height="100%" rx="14" fill="#0D1117"/>
+    <text x="24" y="34" fill="#10B981" font-size="17"
+    font-family="Arial" font-weight="bold">MOST USED LANGUAGES</text>
+    <rect x="25.00" y="58" width="282.27" height="12" fill="#10B981"/>
+        <circle cx="30" cy="101" r="5" fill="#10B981"/>
+        <text x="44" y="105" fill="#E6EDF3"
+        font-size="13" font-family="Arial">JavaScript</text>
+        <text x="320" y="105" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">43.4%</text>
+        <rect x="307.27" y="58" width="181.74" height="12" fill="#38BDF8"/>
+        <circle cx="360" cy="101" r="5" fill="#38BDF8"/>
+        <text x="374" y="105" fill="#E6EDF3"
+        font-size="13" font-family="Arial">Python</text>
+        <text x="650" y="105" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">28.0%</text>
+        <rect x="489.01" y="58" width="72.42" height="12" fill="#A78BFA"/>
+        <circle cx="30" cy="131" r="5" fill="#A78BFA"/>
+        <text x="44" y="135" fill="#E6EDF3"
+        font-size="13" font-family="Arial">TypeScript</text>
+        <text x="320" y="135" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">11.1%</text>
+        <rect x="561.43" y="58" width="70.97" height="12" fill="#F59E0B"/>
+        <circle cx="360" cy="131" r="5" fill="#F59E0B"/>
+        <text x="374" y="135" fill="#E6EDF3"
+        font-size="13" font-family="Arial">CSS</text>
+        <text x="650" y="135" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">10.9%</text>
+        <rect x="632.40" y="58" width="28.23" height="12" fill="#F472B6"/>
+        <circle cx="30" cy="161" r="5" fill="#F472B6"/>
+        <text x="44" y="165" fill="#E6EDF3"
+        font-size="13" font-family="Arial">HTML</text>
+        <text x="320" y="165" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">4.3%</text>
+        <rect x="660.63" y="58" width="12.14" height="12" fill="#60A5FA"/>
+        <circle cx="360" cy="161" r="5" fill="#60A5FA"/>
+        <text x="374" y="165" fill="#E6EDF3"
+        font-size="13" font-family="Arial">Java</text>
+        <text x="650" y="165" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">1.9%</text>
+        <rect x="672.77" y="58" width="1.50" height="12" fill="#F87171"/>
+        <circle cx="30" cy="191" r="5" fill="#F87171"/>
+        <text x="44" y="195" fill="#E6EDF3"
+        font-size="13" font-family="Arial">Jupyter Notebook</text>
+        <text x="320" y="195" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">0.2%</text>
+        <rect x="674.27" y="58" width="0.73" height="12" fill="#A3E635"/>
+        <circle cx="360" cy="191" r="5" fill="#A3E635"/>
+        <text x="374" y="195" fill="#E6EDF3"
+        font-size="13" font-family="Arial">PowerShell</text>
+        <text x="650" y="195" text-anchor="end"
+        fill="#8B949E" font-size="12"
+        font-family="Arial">0.1%</text>
+        </svg>

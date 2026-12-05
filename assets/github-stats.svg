@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="700" height="190" viewBox="0 0 700 190">
+    <title>GITHUB OVERVIEW</title>
+    <rect width="100%" height="100%" rx="14" fill="#0D1117"/>
+    <text x="24" y="34" fill="#10B981" font-size="17"
+    font-family="Arial" font-weight="bold">GITHUB OVERVIEW</text>
+    
+        <rect x="25" y="58" width="150" height="105"
+        rx="10" fill="#161B22" stroke="#30363D"/>
+        <text x="100" y="103" text-anchor="middle"
+        fill="#10B981" font-size="27" font-weight="bold"
+        font-family="Arial">20</text>
+        <text x="100" y="133" text-anchor="middle"
+        fill="#C9D1D9" font-size="11"
+        font-family="Arial">PUBLIC REPOS</text>
+        
+        <rect x="195" y="58" width="150" height="105"
+        rx="10" fill="#161B22" stroke="#30363D"/>
+        <text x="270" y="103" text-anchor="middle"
+        fill="#10B981" font-size="27" font-weight="bold"
+        font-family="Arial">0</text>
+        <text x="270" y="133" text-anchor="middle"
+        fill="#C9D1D9" font-size="11"
+        font-family="Arial">TOTAL STARS</text>
+        
+        <rect x="365" y="58" width="150" height="105"
+        rx="10" fill="#161B22" stroke="#30363D"/>
+        <text x="440" y="103" text-anchor="middle"
+        fill="#10B981" font-size="27" font-weight="bold"
+        font-family="Arial">0</text>
+        <text x="440" y="133" text-anchor="middle"
+        fill="#C9D1D9" font-size="11"
+        font-family="Arial">TOTAL FORKS</text>
+        
+        <rect x="535" y="58" width="150" height="105"
+        rx="10" fill="#161B22" stroke="#30363D"/>
+        <text x="610" y="103" text-anchor="middle"
+        fill="#10B981" font-size="27" font-weight="bold"
+        font-family="Arial">88</text>
+        <text x="610" y="133" text-anchor="middle"
+        fill="#C9D1D9" font-size="11"
+        font-family="Arial">CONTRIBUTIONS</text>
+        </svg>
