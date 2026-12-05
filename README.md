@@ -159,18 +159,24 @@ I enjoy turning ideas into working applications. My interests include backend en
 ## `05 / GITHUB_DASHBOARD`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=U-ARUN07&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E5E7EB&rank_icon=github" height="175" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=U-ARUN07&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E5E7EB&langs_count=8" height="175" alt="Most used languages"/>
+  <img src="./assets/github-stats.svg" height="180" alt="GitHub statistics"/>
+  <img src="./assets/top-languages.svg" height="180" alt="Most used languages"/>
 </p>
+
+---
+
+### `CONTRIBUTION_STREAK`
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=U-ARUN07&theme=dark&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E5E7EB" width="70%" alt="GitHub contribution streak"/>
 </p>
 
+---
+
 ### `CONTRIBUTION_ACTIVITY`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=U-ARUN07&bg_color=0D1117&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+  <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution activity"/>
 </p>
 
 ---
