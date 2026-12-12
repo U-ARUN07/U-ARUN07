@@ -141,6 +141,7 @@ I enjoy turning ideas into working applications. My interests include backend en
   <summary><b>▸ Open repository explorer</b> — browse my public repositories</summary>
 
   <!-- REPO-LIST:START -->
+- **[CodeRisers\_git](https://github.com/U-ARUN07/CodeRisers_git)** — git and github practice `⭐ 0` ` Not specified `
 - **[jwt-authentication-springboot](https://github.com/U-ARUN07/jwt-authentication-springboot)** — JWT Authentication system using Spring Boot, Spring Security, PostgreSQL and Swagger. `⭐ 0` ` Java `
 - **[healthremindapp](https://github.com/U-ARUN07/healthremindapp)** — No description provided. `⭐ 0` ` Not specified `
 - **[demo1](https://github.com/U-ARUN07/demo1)** — No description provided. `⭐ 0` ` Not specified `
